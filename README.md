@@ -29,6 +29,9 @@ A small but formidable list of marketing tools for software developers.
 - [Simple Analytics](https://simpleanalytics.com/): Privacy-focused analytics solution.
 - [Fathom Analytics](https://usefathom.com/): Lightweight privacy-focused analytics solution; free trial available.
 
+## 📱App Store Marketing Tools
+- [GetAppNiche](https://getappniche.com/): iOS App Store market intelligence for revenue estimates, ASO keywords, competitor ads, reviews, and niche research.
+
 ## 🛍eCommerce Platforms
 - [Shopify](https://www.shopify.com/) All-in-one online shop.
 - [Big Cartel](https://www.bigcartel.com/): eCommerce platform for creatives.
@@ -94,5 +97,4 @@ A small but formidable list of marketing tools for software developers.
 
 ---
 List compiled by [Stephanie Morillo](https://www.stephaniemorillo.co/links). Like this list? [Consider becoming a sponsor.](https://github.com/sponsors/rubymorillo/)🌸
-
 

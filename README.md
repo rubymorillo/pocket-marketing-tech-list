@@ -51,6 +51,7 @@ A small but formidable list of marketing tools for software developers.
 ### 🙌🏽Free Tools
 - [Buffer](https://buffer.com/app)
 - [Tweetdeck](https://tweetdeck.twitter.com/)
+- [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 ### 💵Paid Tools
 - [MeetEdgar](https://meetedgar.com/pricing/): Free trial available.
@@ -77,7 +78,7 @@ A small but formidable list of marketing tools for software developers.
 - [Unsplash](https://unsplash.com/): Free stock images.
 
 ## 🧑🏻‍💻Freelancer Marketplaces
-- [Fiverr](http://www.fiverr.com/s2/a6a80da60a): Find everyone from book designers to editors to graphic designers to ghostwriters on Fiverr. I've been working with Fiverr freelancers for sometime with great success. (_Note: Affiliate link_)
+- [Fiverr](https://www.fiverr.com/s2/a6a80da60a): Find everyone from book designers to editors to graphic designers to ghostwriters on Fiverr. I've been working with Fiverr freelancers for sometime with great success. (_Note: Affiliate link_)
 - [Upwork](https://www.upwork.com/)
 - [Wordy.com](https://www.wordy.com/): Proofreading and copyediting services.
 - [99designs](https://99designs.com/): Designer marketplace.

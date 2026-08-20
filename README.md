@@ -14,6 +14,7 @@ A small but formidable list of marketing tools for software developers.
 
 ### 💵Paid Tools
 - [Ahrefs](https://ahrefs.com/): All-in-one SEO tool, from keyword search to site audits.
+- [AdMapix](https://www.admapix.com/): Competitor ad creative research with keyword, country, date, creative type, and industry filters.
 - [AnswerThePublic](https://answerthepublic.com/): Tool for finding search terms and questions people ask around a keyword. It's free to search once per day; more than that you'll need to upgrade.
 - [Ubersuggest](https://neilpatel.com/ubersuggest/): Great for finding content ideas around keywords, among other SEO benefits.
 
@@ -94,5 +95,4 @@ A small but formidable list of marketing tools for software developers.
 
 ---
 List compiled by [Stephanie Morillo](https://www.stephaniemorillo.co/links). Like this list? [Consider becoming a sponsor.](https://github.com/sponsors/rubymorillo/)🌸
-
 
